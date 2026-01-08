@@ -1,0 +1,10 @@
+{
+  "name": "Super AI: The Only Assistant You Need",
+  "description": "An ultra-advanced AGI-level AI system designed for real-time problem solving, voice interaction in multiple languages (English, Hindi, Hinglish), and deeply researched task execution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture",
+    "geolocation"
+  ]
+}
